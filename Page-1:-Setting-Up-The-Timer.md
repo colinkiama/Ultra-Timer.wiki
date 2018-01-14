@@ -1,4 +1,4 @@
-# How to create a Timer Object:
+## How to create a Timer Object:
 ### Default Timer:
 ```
 // Creates a new timer. Its default interval is 100 milliseconds
