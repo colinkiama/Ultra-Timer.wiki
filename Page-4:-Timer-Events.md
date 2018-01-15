@@ -21,7 +21,7 @@ public MainPage()
    myTimer.TimerPaused += MyTimer_TimerPaused;
 }
 
-// When the Timer.PauseTimer() method is called e.g:"myTimer.PauseTimer()", a dialog
+// When the Timer.PauseTimer() method is called e.g: "myTimer.PauseTimer()", a dialog
 // will be shown saying that the timer has been paused
 private async void MyTimer_TimerPaused(object sender, TimerEventArgs e)
 {
