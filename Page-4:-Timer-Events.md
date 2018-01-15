@@ -1,4 +1,4 @@
-## Events Available
+## Events Available:
 **TimerEnded** - Event that occurs when the timer has finished
 
 **TimerTicked** -  Event that occurs when an interval has passed.
@@ -9,7 +9,7 @@
 
 **TimerStarted** - Event that occurs when the timer starts.
 
-## How to use them
+## How to use them:
 
 ```
 // Create a timer
