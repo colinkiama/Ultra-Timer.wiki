@@ -1,3 +1,3 @@
-This is it! this is the official documentation for Ultra Timer.
+Welcome to the the official documentation for Ultra Timer!
 
-Click the links on the sidebar on the right to go to a different page.
+Click the links on the sidebar on the right to go to a different page. (Preferably, Page 1 if you are new to this).
